@@ -1,0 +1,21 @@
+node_modules/
+.next/
+out/
+build/
+coverage/
+*.log
+.DS_Store
+
+# Environment files can contain private API keys.
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+!.env.example
+
+# Local runtime artifacts
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+.env*
